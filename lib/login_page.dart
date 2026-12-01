@@ -1,5 +1,6 @@
 import 'package:_ma_premiere_app/home_page.dart';
 import 'package:flutter/material.dart';
+import 'main.dart';
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
   @override
@@ -44,6 +45,7 @@ class LoginPage extends StatelessWidget {
             ),
             ElevatedButton(
               onPressed: () {
+                prefs.setBool('connecte', true);
                 ScaffoldMessenger.of(context)
                     .showSnackBar(const SnackBar(content: Text('Bienvenue !')));
                     Navigator.pushReplacement(

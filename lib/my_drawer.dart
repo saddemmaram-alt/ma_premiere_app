@@ -1,5 +1,6 @@
+import 'package:_ma_premiere_app/main.dart';
 import 'package:flutter/material.dart';
-import 'anime_page.dart';
+import 'liste_page.dart';
 import 'login_page.dart'; 
 class MyDrawer extends StatelessWidget {
 const MyDrawer({super.key});
@@ -19,7 +20,7 @@ onTap: () {
 Navigator.pop(context);
 Navigator.push(
 context,
-MaterialPageRoute(builder: (context) => const AnimePage()),
+MaterialPageRoute(builder: (context) =>  ListePage())
 );
 },
 ),
@@ -27,10 +28,9 @@ const Divider(),
 ListTile(
 leading: const Icon(Icons.logout, color: Colors.red),
 title: const Text('Déconnexion'),
-onTap: () => Navigator.pushReplacement(
-context,
-MaterialPageRoute(builder: (context) => const LoginPage()),
-),
+onTap: (){
+  prefs.remove('connecte');
+}
 ),
 const DrawerHeader(
 child: Center(
