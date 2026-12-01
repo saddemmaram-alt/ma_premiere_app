@@ -43,6 +43,8 @@ class _ListePageState extends State<ListePage> {
                   height: 56,
                   webHtmlElementStrategy: WebHtmlElementStrategy.fallback,
                 ),
+                title: Text(anime['canonicalTitle']),
+subtitle: Text("${anime['episodeCount']} épisodes"),
                 onTap: () {
                   Navigator.push(
                     context,

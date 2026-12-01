@@ -25,16 +25,17 @@ class _AnimePageState extends State<AnimePage> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Text(
-              'widget.titre',
+             Text(
+              '${widget.titre}',
               style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
             ),
             const Text('Épisodes vus', style: TextStyle(color: Colors.grey)),
             const SizedBox(height: 16),
             Text(
-              '$vus / $widget.total',
+              '$vus / ${widget.total}',
               style: Theme.of(context).textTheme.displayMedium,
             ),
+            
             const SizedBox(height: 24),
             LinearProgressIndicator(value: vus / widget.total),
             const SizedBox(height: 32),
@@ -88,3 +89,4 @@ class _AnimePageState extends State<AnimePage> {
     );
   }
 }
+
